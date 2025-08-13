@@ -1,0 +1,19 @@
+#ejercicio 2
+mi_lista ["jugo, tomate, cebolla, legunbres, zanahoria"]
+print.append
+mi_lista ["jugo, tomate, cebolla, legunbres, zanahoria"]
+print.len(mi_lista)
+
+#ejercicio 3 
+mi_tupla = [ana,treceaños, maracaibo]
+print (mi_tuplas.sort)
+mi_tupla = [ana,treceaños, maracaibo]
+
+#ejercicio 4 Agenda de contactos simples 
+input (f"¿que contacto buscas?")
+if(f"miguel 04146824650")
+print (f"miguel 04146824650")
+else (f"contacto no enconrado")
+
+#Ejercicio 5
+coleccion = ["20", "15", "10", "40", "50"]
